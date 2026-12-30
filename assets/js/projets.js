@@ -53,17 +53,18 @@ window.CHATAX_PROJECTS = [
     folders: true,
     partsLabel: "tournois",
     parts: [
-      { key: "compiegne", title: "Tournoi de Compiègne", kind: "Tournoi · Novembre 2026", photos: 6 },
-      { key: "saint-laurent-blangy", title: "Tournoi de Saint-Laurent-Blangy", kind: "Tournoi · Octobre 2026", photos: 23 },
-      { key: "nieppe", title: "Tournoi de Nieppe", kind: "Tournoi · Septembre 2026", photos: 15 },
-      { key: "wattignies", title: "Tournoi de Wattignies", kind: "Tournoi · Août 2026", photos: 21 },
+      { key: "decembre-2026", title: "Tournoi de décembre", kind: "Tournoi · Décembre 2026", photos: 20 },
+      { key: "compiegne", title: "Tournoi de Compiègne", kind: "Tournoi · Novembre 2026", photos: 9 },
+      { key: "saint-laurent-blangy", title: "Tournoi de Saint-Laurent-Blangy", kind: "Tournoi · Octobre 2026", photos: 27 },
+      { key: "nieppe", title: "Tournoi de Nieppe", kind: "Tournoi · Septembre 2026", photos: 21 },
+      { key: "wattignies", title: "Tournoi de Wattignies", kind: "Tournoi · Août 2026", photos: 26 },
       { key: "merelbeke", title: "Tournoi de Merelbeke", kind: "Tournoi · Belgique · Août 2026", photos: 9 },
       { key: "wenduine", title: "Tournoi de Wenduine", kind: "Tournoi · Belgique · Août 2026", photos: 9 },
-      { key: "flers", title: "Tournoi de Flers", kind: "Tournoi · Mai 2026", photos: 17 },
-      { key: "grand-quevilly", title: "Tournoi international de Grand-Quevilly", kind: "Tournoi international · Mai 2026", photos: 14 },
-      { key: "petit-quevilly", title: "Tournoi de Petit-Quevilly", kind: "Tournoi · Mai 2026", photos: 17 },
-      { key: "laigle", title: "Tournoi de L'Aigle", kind: "Tournoi · Avril 2026", photos: 16 },
-      { key: "beauvais", title: "Tournoi de Beauvais", kind: "Tournoi · Janvier 2026", photos: 17 },
+      { key: "flers", title: "Tournoi de Flers", kind: "Tournoi · Mai 2026", photos: 28 },
+      { key: "grand-quevilly", title: "Tournoi international de Grand-Quevilly", kind: "Tournoi international · Mai 2026", photos: 25 },
+      { key: "petit-quevilly", title: "Tournoi de Petit-Quevilly", kind: "Tournoi · Mai 2026", photos: 29 },
+      { key: "laigle", title: "Tournoi de L'Aigle", kind: "Tournoi · Avril 2026", photos: 35 },
+      { key: "beauvais", title: "Tournoi de Beauvais", kind: "Tournoi · Janvier 2026", photos: 26 },
     ],
   },
 
@@ -175,6 +176,7 @@ window.CHATAX_PROJECTS = [
     parts: [
       { key: "spo-anmtt", dir: "spo-anmtt", title: "SPO Rouen vs Alliance Nîmes-Montpellier TT", kind: "Pro A · 24.11.2026", photos: 106 },
       { key: "alcl", dir: "alcl-grand-quevilly", cover: "alcl-cover.jpg", title: "ALCL Grand-Quevilly vs Quimper", kind: "Pro A Dames · 02.04.2026", photos: 45 },
+      { key: "saint-pierre", title: "ALCL Grand-Quevilly vs Entente Saint-Pierraise", kind: "Pro A Dames · Février 2026", photos: 17 },
     ],
   },
 
@@ -187,6 +189,7 @@ window.CHATAX_PROJECTS = [
     folders: true,
     partsLabel: "matchs",
     parts: [
+      { key: "proville-nantes", title: "Proville vs Nantes", kind: "Pro B · 11.12.2026", photos: 14 },
       { key: "vs-amiens", dir: "lmtt/vs-amiens", title: "LMTT vs Amiens", kind: "Pro B · 22.09.2026", photos: 82 },
     ],
   },
