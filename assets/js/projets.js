@@ -53,7 +53,7 @@ window.CHATAX_PROJECTS = [
     folders: true,
     partsLabel: "tournois",
     parts: [
-      { key: "decembre-2026", title: "Tournoi de décembre", kind: "Tournoi · Décembre 2026", photos: 20 },
+      { key: "decembre-2026", title: "Tournoi de Châteauneuf-en-Thymerais", kind: "Tournoi · Décembre 2026", photos: 20 },
       { key: "compiegne", title: "Tournoi de Compiègne", kind: "Tournoi · Novembre 2026", photos: 9 },
       { key: "saint-laurent-blangy", title: "Tournoi de Saint-Laurent-Blangy", kind: "Tournoi · Octobre 2026", photos: 27 },
       { key: "nieppe", title: "Tournoi de Nieppe", kind: "Tournoi · Septembre 2026", photos: 21 },
