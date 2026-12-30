@@ -894,3 +894,12 @@ body.album-on .album { inset: var(--nav-h) 0 0; }
   .reels .rcard__desc, .reels .rcard__cta { display: none; }
   .reels .rcard__play { transform: scale(.75); }
 }
+
+/* Réalisations > Photos : le portfolio photo incrusté dans la page */
+.folio { margin-top: 28px; border-radius: var(--radius); overflow: hidden; background: #111; box-shadow: var(--shadow); }
+.folio__bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; background: var(--navy); color: #fff; }
+.folio__bar h3 { margin: 0; font-family: var(--f-display); font-weight: 900; font-size: clamp(17px, 2vw, 24px); line-height: 1.1; text-transform: uppercase; }
+.folio__link { flex: none; padding: 8px 0; font-size: 14px; font-weight: 700; color: #fff; }
+.folio__link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.folio__frame { display: block; width: 100%; height: min(78vh, 760px); border: 0; background: #111; }
+@media (max-width: 639px) { .folio { margin-top: 18px; } .folio__bar { padding: 8px 14px; } .folio__link { font-size: 13px; } .folio__frame { height: min(60vh, 460px); } }

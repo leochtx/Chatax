@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=96">
+  <link rel="stylesheet" href="assets/css/style.css?v=97">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -93,7 +93,17 @@
               </span>
               <span class="acc__arrow" aria-hidden="true"></span>
             </summary>
-            <div class="acc__body"><div class="projects" data-albums></div></div>
+            <div class="acc__body">
+              <div class="projects" data-albums></div>
+              <!-- portfolio photo (site à part) affiché dans la page ; il se met à jour tout seul -->
+              <div class="folio">
+                <div class="folio__bar">
+                  <h3>Mon portfolio photo</h3>
+                  <a class="folio__link" href="https://leonardchatoux-photos.vercel.app/" target="_blank" rel="noopener">Ouvrir en grand <span aria-hidden="true">↗</span></a>
+                </div>
+                <iframe class="folio__frame" src="https://leonardchatoux-photos.vercel.app/" title="Portfolio photo de Léonard Chatoux" loading="lazy"></iframe>
+              </div>
+            </div>
           </details>
         </div>
 
